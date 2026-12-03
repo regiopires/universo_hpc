@@ -8,12 +8,12 @@ Os guias priorizam procedimentos reproduzíveis, comandos utilizados e resultado
 
 | Software | Guia |
 |---|---|
-| AlphaFold | [Instalação e uso](instalacoes/alphafold/AlphaFold.md) |
-| Amber 22 | [Compilação e instalação serial com GNU](instalacoes/amber/Amber-22-serial-GNU.md) |
-| Fragment Hotspots | [Instalação e uso](instalacoes/fragment-hotspots/Fragment-Hotspots.md) |
-| gmx_MMPBSA 1.7.1 | [Instalação e validação](instalacoes/gmx-mmpbsa/gmx_MMPBSA-1.7.1.md) |
-| ORCA 6.1.1 | [Instalação e teste serial](instalacoes/orca/ORCA-6.1.1.md) |
-| PLUTO 4.4 + Chombo 3.2 | [Compilação e teste](instalacoes/pluto-chombo/PLUTO-4.4-Chombo-3.2.md) |
+| AlphaFold | [Compilação, instalação e validação](instalacoes/alphafold/AlphaFold.md) |
+| Amber 22 | [Compilação, instalação e validação](instalacoes/amber/Amber-22-serial-GNU.md) |
+| Fragment Hotspots | [Compilação, instalação e validação](instalacoes/fragment-hotspots/Fragment-Hotspots.md) |
+| gmx_MMPBSA 1.7.1 | [Compilação, instalação e validação](instalacoes/gmx-mmpbsa/gmx_MMPBSA-1.7.1.md) |
+| ORCA 6.1.1 | [Compilação, instalação e validação](instalacoes/orca/ORCA-6.1.1.md) |
+| PLUTO 4.4 + Chombo 3.2 | [Compilação, instalação e validação](instalacoes/pluto-chombo/PLUTO-4.4-Chombo-3.2.md) |
 
 ## Critérios de documentação
 
