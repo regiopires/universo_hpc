@@ -1,2 +1,27 @@
-# universo_hpc
-Documentação técnica sobre HPC, computação científica, instalações de software e administração de clusters.
+# Universo HPC
+
+Documentação técnica prática sobre computação de alto desempenho (HPC), computação científica, instalação de softwares e execução de aplicações em ambientes Linux.
+
+Os guias priorizam procedimentos reproduzíveis, comandos utilizados e resultados efetivamente verificados. Caminhos, nomes de usuários, endereços e detalhes de infraestrutura de ambientes privados são substituídos por exemplos genéricos.
+
+## Instalação de softwares
+
+| Software | Guia |
+|---|---|
+| AlphaFold | [Instalação e uso](instalacoes/alphafold/AlphaFold.md) |
+| Fragment Hotspots | [Instalação e uso](instalacoes/fragment-hotspots/Fragment-Hotspots.md) |
+| gmx_MMPBSA 1.7.1 | [Instalação e validação](instalacoes/gmx-mmpbsa/gmx_MMPBSA-1.7.1.md) |
+| ORCA 6.1.1 | [Instalação e teste serial](instalacoes/orca/ORCA-6.1.1.md) |
+| PLUTO 4.4 + Chombo 3.2 | [Compilação e teste](instalacoes/pluto-chombo/PLUTO-4.4-Chombo-3.2.md) |
+
+## Critérios de documentação
+
+- Publicar somente procedimentos com base em registros de execução.
+- Diferenciar claramente etapas realizadas, exemplos de uso e validações concluídas.
+- Não apresentar testes não executados como resultados comprovados.
+- Não incluir dados pessoais, nomes de instituições, clusters, hosts, endereços IP ou caminhos internos.
+- Omitir tentativas malsucedidas, erros corrigidos e etapas temporárias de depuração que não sejam necessárias para reproduzir o procedimento.
+
+## Observação
+
+Versões de software, dependências, URLs de download e requisitos de hardware podem mudar. Consulte sempre a documentação oficial dos projetos antes de reproduzir os procedimentos.
