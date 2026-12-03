@@ -8,14 +8,24 @@ Os guias priorizam procedimentos reproduzíveis, comandos utilizados e resultado
 
 | Software | Guia |
 |---|---|
-| Alphafold | [Compilação, instalação e validação](instalacoes/alphafold/AlphaFold.md) |
-| Amber - 22 | [Compilação, instalação e validação](instalacoes/amber/Amber-22-serial-GNU.md) |
-| Fragment hotspots | [Compilação, instalação e validação](instalacoes/fragment-hotspots/Fragment-Hotspots.md) |
-| Gcc - 15.1.0 | [Compilação, instalação e validação](instalacoes/gcc/GCC-15.1.0.md) |
-| Gromacs - 2024.4 | [Compilação, instalação e validação](instalacoes/gromacs/Gromacs-2024.4.md) |
-| Gmx mmpbsa - 1.7.1 | [Compilação, instalação e validação](instalacoes/gmx-mmpbsa/gmx_MMPBSA-1.7.1.md) |
-| Orca - 6.1.1 | [Compilação, instalação e validação](instalacoes/orca/ORCA-6.1.1.md) |
-| Pluto - 4.4 + Chombo - 3.2 | [Compilação, instalação e validação](instalacoes/pluto-chombo/PLUTO-4.4-Chombo-3.2.md) |
+| Alphafold | [Compilação e instalação](instalacoes/alphafold/AlphaFold.md) |
+| Amber - 22 | [Compilação e instalação](instalacoes/amber/Amber-22-serial-GNU.md) |
+| Fragment hotspots | [Compilação e instalação](instalacoes/fragment-hotspots/Fragment-Hotspots.md) |
+| Gcc - 15.1.0 | [Compilação e instalação](instalacoes/gcc/GCC-15.1.0.md) |
+| Gromacs - 2024.4 | [Compilação e instalação](instalacoes/gromacs/Gromacs-2024.4.md) |
+| Gmx mmpbsa - 1.7.1 | [Compilação e instalação](instalacoes/gmx-mmpbsa/gmx_MMPBSA-1.7.1.md) |
+| Orca - 6.1.1 | [Compilação e instalação](instalacoes/orca/ORCA-6.1.1.md) |
+| Pluto - 4.4 + Chombo - 3.2 | [Compilação e instalação](instalacoes/pluto-chombo/PLUTO-4.4-Chombo-3.2.md) |
+
+## Procedimentos parciais
+
+Os documentos desta seção registram somente as etapas de instalação disponíveis nos materiais de origem. A configuração, compilação ou instalação final pode não estar concluída.
+
+| Software | Guia | Situação |
+|---|---|---|
+| Amber - 24.0.0 | [Instalação](instalacoes/amber/Amber-24.0.0-procedimento-parcial.md) | Configuração CMake registrada |
+| AmberTools - 25.0.0 | [Instalação](instalacoes/ambertools/AmberTools-25.0.0-procedimento-parcial.md) | Configuração CMake registrada |
+| LAMMPS - 2026.3.30 | [Instalação](instalacoes/lammps/LAMMPS-2026.3.30.md) | Compilação e instalação registradas |
 
 ## Critérios de documentação
 
