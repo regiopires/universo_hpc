@@ -9,6 +9,7 @@ Os guias priorizam procedimentos reproduzíveis, comandos utilizados e resultado
 | Software | Guia |
 |---|---|
 | AlphaFold | [Instalação e uso](instalacoes/alphafold/AlphaFold.md) |
+| Amber 22 | [Compilação e instalação serial com GNU](instalacoes/amber/Amber-22-serial-GNU.md) |
 | Fragment Hotspots | [Instalação e uso](instalacoes/fragment-hotspots/Fragment-Hotspots.md) |
 | gmx_MMPBSA 1.7.1 | [Instalação e validação](instalacoes/gmx-mmpbsa/gmx_MMPBSA-1.7.1.md) |
 | ORCA 6.1.1 | [Instalação e teste serial](instalacoes/orca/ORCA-6.1.1.md) |
