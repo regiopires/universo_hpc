@@ -104,8 +104,8 @@ O comando deve ser executado no mesmo diretório de compilação em que foi real
 
 O registro original informa os seguintes nomes de módulos de execução:
 
-- Variante sem CUDA: `gromacs/2024.4_openmpi_gnu_sequana`.
-- Variante com CUDA: `gromacs/2024.4_openmpi_gnu+cuda_sequana`.
+- Variante sem CUDA: `gromacs/2024.4_openmpi_gnu`.
+- Variante com CUDA: `gromacs/2024.4_openmpi_gnu+cuda`.
 
 Esses nomes são específicos do ambiente de origem e não devem ser usados literalmente em outro sistema. Na variante com CUDA, o arquivo original apresenta o nome do módulo, mas não registra explicitamente o comando `module load`.
 
